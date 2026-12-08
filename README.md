@@ -1,5 +1,4 @@
-# CMPE_310_09
-
-as --32 she_scroll.s -o she_scroll.o
-ld -m elf_i386 -Ttext=0 -e start -o she_scroll.elf she_scroll.o
-objcopy -O binary she_scroll.elf she_scroll.bin
+# Lab_8255
+# as --32 -o she_scroll.o she_scroll.s
+# ld -m elf_i386 -s -e start -o she_scroll she_scroll.o
+# ./she_scroll

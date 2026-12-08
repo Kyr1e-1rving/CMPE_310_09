@@ -1,0 +1,13 @@
+*.o
+*.elf
+*.bin
+*.lst
+*.out
+ 
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+ 
